@@ -11,7 +11,7 @@
 ### 🛠️ My Tech Stack
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=lua,js,ts,git,vscode" />
+    <img src="https://skillicons.dev/icons?i=lua,js,ts,py,git,vscode" />
   </a>
 </p>
 
